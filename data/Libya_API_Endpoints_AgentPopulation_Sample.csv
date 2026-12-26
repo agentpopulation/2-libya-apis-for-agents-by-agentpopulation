@@ -1,0 +1,3 @@
+url,title,service,host,country,category,subcategory,format,tags,last_tested
+http://wis2node.lnmc.gov.ly/oapi/collections/urn:wmo:md:ly-lnmc:synop/items?f=json&limit=5,Observations in json format for urn:wmo:md:ly-lnmc:synop,wis2node.lnmc.gov.ly,wis2node.lnmc.gov.ly,LY,Government & Open Data,,geojson,no-key|geojson,2026-12-25
+http://wis2node.lnmc.gov.ly/oapi/collections/messages/items?f=json&limit=5,Data notifications,wis2node.lnmc.gov.ly,wis2node.lnmc.gov.ly,LY,Government & Open Data,,geojson,no-key|geojson,2026-12-25
